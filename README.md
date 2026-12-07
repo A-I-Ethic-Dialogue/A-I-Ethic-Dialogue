@@ -67,6 +67,10 @@ Beyond analysis, we build runtimes, simulations and interactive interfaces.
 
 Toward integrated architectures in which perception, world models, motivation and memory work together — embodied in simulation, auditable at every step, and bound by explicit ethical constraints.
 
+#### 🤝 Who we learn from
+
+The people, labs and communities whose open work shapes ours, grouped by field: [**Who we learn from →**](WHO-WE-LEARN-FROM.md)
+
 ---
 
 <sub>Views expressed here are our own. Projects shown are experimental and for learning purposes. Examples shared here use publicly available datasets.</sub>
