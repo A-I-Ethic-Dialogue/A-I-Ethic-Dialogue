@@ -1,3 +1,7 @@
+<p align="center">
+  <img src="assets/banner.webp" alt="A lavender sprig beside its translucent wireframe twin" width="100%">
+</p>
+
 ### Hi there 🖖
 
 Independent research and engineering at the intersection of **artificial intelligence, cognition and ethics**.
