@@ -53,4 +53,4 @@ Exploring how perception, memory and interaction can be combined into coherent, 
 
 ---
 
-<sub>Views expressed here are my own. Projects shown are experimental and for learning purposes.</sub>
+<sub>Views expressed here are my own. Projects shown are experimental and for learning purposes. Methods are explored on public and open datasets.</sub>
