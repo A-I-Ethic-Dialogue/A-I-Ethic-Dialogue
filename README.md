@@ -52,11 +52,22 @@ Ideas on how to organise this differently are welcome — feel free to [open an 
 - **Results that must hold up are computed in frozen environments** — reproducibility over novelty
 - **Updates are tested in clones first**, with snapshots as a safety net
 - **Statements are linked to their sources** through knowledge graphs
-- **Ethics and safety from the first design step**, not added at the end
+- **Ethics and safety from the first design step** — part of the architecture, not a filter added at the end
 
-#### 🌱 Currently
+#### 🏗️ Systems engineering
 
-Exploring how perception, memory and interaction can be combined into coherent, understandable AI systems.
+Beyond analysis, we build runtimes, simulations and interactive interfaces.
+
+| Layer | What we work with |
+|---|---|
+| Runtime & tooling | TypeScript · Node.js · Python · Make · pytest · Ruff |
+| Simulation & embodiment | MuJoCo · Skyfield · libRoadRunner · Three.js · React Three Fiber |
+| Neural & adaptive models | PyTorch · MLX · liquid neural networks (ncps) · pymdp |
+| Studied & referenced | PSI theory · MicroPsi · OpenCog Hyperon · JEPA world models · Braindecode · BrainPy · pyRiemann · PsychoPy |
+
+#### 🧭 Where it's heading
+
+Toward integrated architectures in which perception, world models, motivation and memory work together — embodied in simulation, auditable at every step, and bound by explicit ethical constraints.
 
 ---
 
