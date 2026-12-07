@@ -1,0 +1,36 @@
+### Hi there 🖖
+
+Independent research and engineering at the intersection of **artificial intelligence, cognition and ethics**.
+The guiding question: *how can intelligent systems perceive, reason and act together with people — transparently and safely?*
+
+---
+
+#### 🧭 Focus areas
+
+- **Multimodal AI** — combining vision, language and other signals into shared representations
+- **Cognitive architectures** — memory, attention and planning as building blocks of agent behaviour
+- **Agentic systems** — tool-using agents, orchestration and human-in-the-loop workflows
+- **Predictive & self-supervised learning** — world models that learn structure from observation
+- **Neuro-inspired computing** — ideas from neuroscience as inspiration for machine learning
+- **Embodied & simulated environments** — testing behaviour in physics-based simulation
+- **Human–AI interaction** — shared attention, explainability and trustworthy collaboration
+- **AI safety as a system** — safety treated as a property of the whole pipeline, not a single filter
+
+#### 🛠️ Working with
+
+`Python` · `PyTorch` · `Jupyter` · `Git` · `LLM APIs` · `Agent frameworks` · `Simulation tools` · `Markdown knowledge bases`
+
+#### 🔬 How I work
+
+- Prototype first, then document what was learned
+- Open research and open source as a starting point
+- Knowledge kept in structured, linked notes
+- Ethics and safety considered from the first design step, not added at the end
+
+#### 🌱 Currently
+
+Exploring how perception, memory and interaction can be combined into coherent, understandable AI systems.
+
+---
+
+<sub>Views expressed here are my own. Projects shown are experimental and for learning purposes.</sub>
