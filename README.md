@@ -40,12 +40,12 @@ NumPy · SciPy · pandas · Polars · scikit-learn · statsmodels · SymPy · xa
 |---|---|---|
 | `research-core` | AI & deep learning | PyTorch · MLX · Transformers · timm · Lightning · MLflow · Hydra |
 | `neuro` | Brain signals, BCI, spiking & biophysical models | MNE · braindecode · BrainFlow · YASA · Nilearn · snnTorch · Norse · SpikingJelly · NIR · Brian2 · NEURON · Nengo |
-| `kognition` | Integrated information & information dynamics | PyPhi (Φ) · copent · Nengo |
+| `cognition` | Integrated information & information dynamics | PyPhi (Φ) · copent · Nengo |
 | `emotion` | Active inference | pymdp · JAX · PyTorch |
-| `neurosymbolik` | Neural ↔ symbolic, probabilistic, causal, fuzzy | Pyro · ArviZ · pgmpy · LTNtorch · scikit-fuzzy · Z3 · DoWhy · causal-learn · RDFLib · Owlready2 |
+| `neurosymbolic` | Neural ↔ symbolic, probabilistic, causal, fuzzy | Pyro · ArviZ · pgmpy · LTNtorch · scikit-fuzzy · Z3 · DoWhy · causal-learn · RDFLib · Owlready2 |
 | `quantum` | Quantum computing & quantum ML | Qiskit · Cirq · PennyLane · quimb · PyQuil · Braket · D-Wave Ocean |
-| `medizin` | Medical imaging, physiology, clinical statistics | MONAI · TorchIO · SimpleITK · pydicom · NeuroKit2 · lifelines |
-| `genomik` | Sequences, genomes, single-cell, phylogenetics | Biopython · pysam · pyensembl · Scanpy · AnnData · scikit-bio · DendroPy |
+| `medicine` | Medical imaging, physiology, clinical statistics | MONAI · TorchIO · SimpleITK · pydicom · NeuroKit2 · lifelines |
+| `genomic` | Sequences, genomes, single-cell, phylogenetics | Biopython · pysam · pyensembl · Scanpy · AnnData · scikit-bio · DendroPy |
 | `evolution` | Evolutionary & genetic algorithms, neuroevolution | DEAP · PyGAD · pymoo · CMA-ES · NEAT · EvoTorch · Nevergrad |
 | `exposom` | Environment, geo, climate, knowledge graphs | GeoPandas · Rasterio · rioxarray · Cartopy · OSMnx · Meteostat · pvlib · RDFLib |
 | `airq` | Air-quality data analysis | pandas · statsmodels · scikit-learn · SciPy · seaborn |
