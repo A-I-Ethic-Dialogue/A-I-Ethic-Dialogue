@@ -21,38 +21,36 @@ The guiding question: *how can intelligent systems perceive, reason and act toge
 - **AI safety as a system** — safety treated as a property of the whole pipeline, not a single filter
 - **Quantum & interdisciplinary science** — bringing methods from physics, life and earth sciences into AI research
 
-#### 🧰 Research toolkit
-
-Eleven conda environments on Apple Silicon (PyTorch on Metal, MLX) — **one per field, not per project**.
-Shared scientific core across the environments:
-NumPy · SciPy · pandas · Polars · scikit-learn · statsmodels · SymPy · xarray · NetworkX · JupyterLab
-
-| Environment | Field | Key libraries | Updates |
-|---|---|---|:---:|
-| `research-core` | AI & deep learning | PyTorch · MLX · Transformers · timm · Lightning · MLflow · Hydra | 🟢 |
-| `neuro` | Brain signals, BCI, spiking & biophysical models | MNE · braindecode · BrainFlow · YASA · Nilearn · snnTorch · Norse · SpikingJelly · NIR · Brian2 · NEURON · Nengo | 🟡 |
-| `kognition` | Integrated information & information dynamics | PyPhi (Φ) · copent · Nengo | 🟡 |
-| `emotion` | Active inference | pymdp · JAX · PyTorch | 🟢 |
-| `neurosymbolik` | Neural ↔ symbolic, probabilistic, causal, fuzzy | Pyro · ArviZ · pgmpy · LTNtorch · scikit-fuzzy · Z3 · DoWhy · causal-learn · RDFLib · Owlready2 | 🟡 |
-| `quantum` | Quantum computing & quantum ML | Qiskit · Cirq · PennyLane · quimb · PyQuil · Braket · D-Wave Ocean | 🟢 |
-| `medizin` | Medical imaging, physiology, clinical statistics | MONAI · TorchIO · SimpleITK · pydicom · NeuroKit2 · lifelines | 🟡 |
-| `genomik` | Sequences, genomes, single-cell, phylogenetics | Biopython · pysam · pyensembl · Scanpy · AnnData · scikit-bio · DendroPy | 🟢 |
-| `evolution` | Evolutionary & genetic algorithms, neuroevolution | DEAP · PyGAD · pymoo · CMA-ES · NEAT · EvoTorch · Nevergrad | 🟢 |
-| `exposom` | Environment, geo, climate, knowledge graphs | GeoPandas · Rasterio · rioxarray · Cartopy · OSMnx · Meteostat · pvlib · RDFLib | 🟢 |
-| `airq` | Air-quality data analysis | pandas · statsmodels · scikit-learn · SciPy · seaborn | 🔒 |
-
-<sub>🟢 active — updated freely · 🟡 stable — single packages only, then tested · 🔒 frozen — never updated, for reproducible results</sub>
-
-Ideas on how to organise this differently are welcome — feel free to [open an issue](https://github.com/A-I-Ethic-Dialogue/A-I-Ethic-Dialogue/issues).
-
 #### 🔬 How we work
 
 - **One environment per field, not per project** — new ones only where dependencies truly conflict
 - **Shared building blocks become lightweight libraries**, usable in every environment
-- **Results that must hold up are computed in frozen environments** — reproducibility over novelty
+- **Environments behind results that must hold up are pinned** for reproducible runs
 - **Updates are tested in clones first**, with snapshots as a safety net
 - **Statements are linked to their sources** through knowledge graphs
 - **Ethics and safety from the first design step** — part of the architecture, not a filter added at the end
+
+#### 🧰 Research toolkit
+
+Eleven conda environments on Apple Silicon (PyTorch on Metal, MLX).
+Shared scientific core across the environments:
+NumPy · SciPy · pandas · Polars · scikit-learn · statsmodels · SymPy · xarray · NetworkX · JupyterLab
+
+| Environment | Field | Key libraries |
+|---|---|---|
+| `research-core` | AI & deep learning | PyTorch · MLX · Transformers · timm · Lightning · MLflow · Hydra |
+| `neuro` | Brain signals, BCI, spiking & biophysical models | MNE · braindecode · BrainFlow · YASA · Nilearn · snnTorch · Norse · SpikingJelly · NIR · Brian2 · NEURON · Nengo |
+| `kognition` | Integrated information & information dynamics | PyPhi (Φ) · copent · Nengo |
+| `emotion` | Active inference | pymdp · JAX · PyTorch |
+| `neurosymbolik` | Neural ↔ symbolic, probabilistic, causal, fuzzy | Pyro · ArviZ · pgmpy · LTNtorch · scikit-fuzzy · Z3 · DoWhy · causal-learn · RDFLib · Owlready2 |
+| `quantum` | Quantum computing & quantum ML | Qiskit · Cirq · PennyLane · quimb · PyQuil · Braket · D-Wave Ocean |
+| `medizin` | Medical imaging, physiology, clinical statistics | MONAI · TorchIO · SimpleITK · pydicom · NeuroKit2 · lifelines |
+| `genomik` | Sequences, genomes, single-cell, phylogenetics | Biopython · pysam · pyensembl · Scanpy · AnnData · scikit-bio · DendroPy |
+| `evolution` | Evolutionary & genetic algorithms, neuroevolution | DEAP · PyGAD · pymoo · CMA-ES · NEAT · EvoTorch · Nevergrad |
+| `exposom` | Environment, geo, climate, knowledge graphs | GeoPandas · Rasterio · rioxarray · Cartopy · OSMnx · Meteostat · pvlib · RDFLib |
+| `airq` | Air-quality data analysis | pandas · statsmodels · scikit-learn · SciPy · seaborn |
+
+Ideas on how to organise this differently are welcome — feel free to [open an issue](https://github.com/A-I-Ethic-Dialogue/A-I-Ethic-Dialogue/issues).
 
 #### 🏗️ Systems engineering
 
@@ -71,4 +69,4 @@ Toward integrated architectures in which perception, world models, motivation an
 
 ---
 
-<sub>Views expressed here are our own. Projects shown are experimental and for learning purposes. Methods are explored on public and open datasets.</sub>
+<sub>Views expressed here are our own. Projects shown are experimental and for learning purposes. Examples shared here use publicly available datasets.</sub>
