@@ -19,10 +19,26 @@ The guiding question: *how can intelligent systems perceive, reason and act toge
 - **Embodied & simulated environments** — testing behaviour in physics-based simulation
 - **Human–AI interaction** — shared attention, explainability and trustworthy collaboration
 - **AI safety as a system** — safety treated as a property of the whole pipeline, not a single filter
+- **Quantum & interdisciplinary science** — bringing methods from physics, life and earth sciences into AI research
 
 #### 🛠️ Working with
 
 `Python` · `PyTorch` · `Jupyter` · `Git` · `LLM APIs` · `Agent frameworks` · `Simulation tools` · `Markdown knowledge bases`
+
+<details>
+<summary>🧰 Research toolkit</summary>
+
+| Area | Selected libraries |
+|---|---|
+| Core ML & data | PyTorch · Transformers · scikit-learn · pandas · Polars · xarray |
+| Neuroscience & neuromorphic | MNE · Nilearn · Brian2 · NEURON · Nengo · snnTorch |
+| Neuro-symbolic & causal | Pyro · pgmpy · DoWhy · causal-learn · Z3 · RDFLib · Owlready2 |
+| Quantum computing | Qiskit · PennyLane · Cirq |
+| Life sciences | Biopython · Scanpy · scikit-bio · MONAI · lifelines |
+| Earth & environment | GeoPandas · Rasterio · OSMnx · Cartopy |
+| Evolution & optimisation | DEAP · Gymnasium · NetworkX |
+
+</details>
 
 #### 🔬 How I work
 
