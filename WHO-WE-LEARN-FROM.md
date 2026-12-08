@@ -127,6 +127,7 @@ Grouped by field for browsing: a selection, not a ranking, alphabetical within e
 | [David Shapiro](https://github.com/daveshap) | OpenAI_Agent_Swarm · ACE_Framework · ChatGPT_Custom_Instructions |
 | [Denis Alevi](https://github.com/denisalevi) | bib4llm · brian2-network-multiplier · vae-tf |
 | [Digital Life Project Series](https://github.com/dlp3d-ai) | dlp3d.ai · audio2face · orchestrator |
+| [École de Neuropsychologie](https://github.com/neuropsychology) | NeuroKit |
 | [Extropic](https://github.com/extropic-ai) | thrml · torx · sparse-transformers |
 | [Hanson Robotics](https://github.com/hansonrobotics) | Anthropomorphic-Robot-Hand · HEAD · bert-as-service |
 | [Human Brain Project](https://github.com/HumanBrainProject) | hbp-neuromorphic-client · openMINDS · neuroglancer-scripts |
@@ -140,7 +141,6 @@ Grouped by field for browsing: a selection, not a ranking, alphabetical within e
 | [sapientinc](https://github.com/sapientinc) | HRM (Hierarchical Reasoning Model) |
 | [Stanford Memory Lab](https://github.com/WagnerLab) | fmri_notes · ECoG_PPC_RecogMemory |
 | [The Blue Brain Project](https://github.com/BlueBrain) | HighFive · Brayns · nexus |
-| [École de Neuropsychologie](https://github.com/neuropsychology) | NeuroKit |
 
 ### 🌉 Mathematics, logic & quantum computing
 

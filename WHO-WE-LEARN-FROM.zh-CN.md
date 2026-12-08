@@ -2,7 +2,7 @@
 
 <p><a href="WHO-WE-LEARN-FROM.md"><b>English</b></a> · <b>简体中文</b></p>
 
-**谢谢。** 我们所知道的很多东西，都是从那些公开分享代码、论文与耐心讲解的人那里学来的。这一页是我们表达感谢的方式，也希望帮助更多人找到他们。
+**谢谢**每一位公开分享代码和论文、耐心讲解的朋友。我们从你们的工作中学到了很多，也希望这份整理能帮助更多人找到你们。
 
 按领域分组，便于浏览：仅为精选，并非排名；各领域内按字母顺序排列。
 
@@ -127,6 +127,7 @@
 | [David Shapiro](https://github.com/daveshap) | OpenAI_Agent_Swarm · ACE_Framework · ChatGPT_Custom_Instructions |
 | [Denis Alevi](https://github.com/denisalevi) | bib4llm · brian2-network-multiplier · vae-tf |
 | [Digital Life Project Series](https://github.com/dlp3d-ai) | dlp3d.ai · audio2face · orchestrator |
+| [École de Neuropsychologie](https://github.com/neuropsychology) | NeuroKit |
 | [Extropic](https://github.com/extropic-ai) | thrml · torx · sparse-transformers |
 | [Hanson Robotics](https://github.com/hansonrobotics) | Anthropomorphic-Robot-Hand · HEAD · bert-as-service |
 | [Human Brain Project](https://github.com/HumanBrainProject) | hbp-neuromorphic-client · openMINDS · neuroglancer-scripts |
@@ -140,7 +141,6 @@
 | [sapientinc](https://github.com/sapientinc) | HRM (Hierarchical Reasoning Model) |
 | [Stanford Memory Lab](https://github.com/WagnerLab) | fmri_notes · ECoG_PPC_RecogMemory |
 | [The Blue Brain Project](https://github.com/BlueBrain) | HighFive · Brayns · nexus |
-| [École de Neuropsychologie](https://github.com/neuropsychology) | NeuroKit |
 
 ### 🌉 数学、逻辑与量子计算
 
