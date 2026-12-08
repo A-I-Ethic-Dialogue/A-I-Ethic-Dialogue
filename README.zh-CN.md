@@ -82,7 +82,7 @@ NumPy · SciPy · pandas · Polars · scikit-learn · statsmodels · SymPy · xa
 
 #### 🤝 我们向谁学习
 
-按领域整理的个人、实验室与社区——他们的开放成果塑造了我们的工作：[**我们向谁学习 →**](WHO-WE-LEARN-FROM.md)
+按领域整理的个人、实验室与社区——他们的开放成果塑造了我们的工作：[**我们向谁学习 →**](WHO-WE-LEARN-FROM.zh-CN.md)
 
 ---
 

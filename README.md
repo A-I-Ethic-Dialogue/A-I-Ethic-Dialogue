@@ -108,7 +108,7 @@ Toward integrated architectures in which perception, world models, motivation an
 #### 🤝 Who we learn from · 我们向谁学习
 
 The people, labs and communities whose open work shapes ours, grouped by field: [**Who we learn from →**](WHO-WE-LEARN-FROM.md)<br>
-按领域整理的个人、实验室与社区——他们的开放成果塑造了我们的工作：[**我们向谁学习 →**](WHO-WE-LEARN-FROM.md)
+按领域整理的个人、实验室与社区——他们的开放成果塑造了我们的工作：[**我们向谁学习 →**](WHO-WE-LEARN-FROM.zh-CN.md)
 
 ---
 

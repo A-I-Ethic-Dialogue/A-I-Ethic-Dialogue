@@ -1,27 +1,27 @@
-# Who we learn from · 我们向谁学习
+# Who we learn from
 
-People, labs and communities whose open work shapes how we think and build — grouped by field so others can find their way around.<br>
-这些个人、实验室与社区的开放成果塑造了我们的思考与构建方式——按领域分组，便于他人查阅。
+<p><b>English</b> · <a href="WHO-WE-LEARN-FROM.zh-CN.md"><b>简体中文</b></a></p>
 
-Thank you to everyone listed here for sharing your work openly. This is a selection, not a ranking; within each field the order is alphabetical.<br>
-感谢此处列出的每一位公开分享自己的成果。本列表仅为精选，并非排名；各领域内按字母顺序排列。
+**Thank you.** Much of what we know, we learned from people who share their code, papers and patient explanations openly. This page is our way of saying so — and of helping others find them.
 
-| Field · 领域 | Accounts · 账户 |
+Grouped by field for browsing: a selection, not a ranking, alphabetical within each field.
+
+| Field | Accounts |
 |---|---:|
-| [🤖 AI research & models · 人工智能研究与模型](#-ai-research--models--人工智能研究与模型) | 45 |
-| [🧩 Agents & AI tooling · 智能体与人工智能工具](#-agents--ai-tooling--智能体与人工智能工具) | 38 |
-| [🧠 Cognition, brain & neurotechnology · 认知、大脑与神经技术](#-cognition-brain--neurotechnology--认知大脑与神经技术) | 25 |
-| [🌉 Mathematics, logic & quantum computing · 数学、逻辑与量子计算](#-mathematics-logic--quantum-computing--数学逻辑与量子计算) | 8 |
-| [🧬 Biology & medicine · 生物与医学](#-biology--medicine--生物与医学) | 21 |
-| [🌍 Earth & space · 地球与太空](#-earth--space--地球与太空) | 25 |
-| [🌱 Artificial life & evolution · 人工生命与进化](#-artificial-life--evolution--人工生命与进化) | 10 |
-| [🦾 Robotics & simulation · 机器人与仿真](#-robotics--simulation--机器人与仿真) | 19 |
-| [🎨 3D, game engines & design · 三维、游戏引擎与设计](#-3d-game-engines--design--三维游戏引擎与设计) | 26 |
-| [🧰 Data, visualization & developer tools · 数据、可视化与开发工具](#-data-visualization--developer-tools--数据可视化与开发工具) | 10 |
+| [🤖 AI research & models](#-ai-research--models) | 45 |
+| [🧩 Agents & AI tooling](#-agents--ai-tooling) | 38 |
+| [🧠 Cognition, brain & neurotechnology](#-cognition-brain--neurotechnology) | 25 |
+| [🌉 Mathematics, logic & quantum computing](#-mathematics-logic--quantum-computing) | 8 |
+| [🧬 Biology & medicine](#-biology--medicine) | 21 |
+| [🌍 Earth & space](#-earth--space) | 25 |
+| [🌱 Artificial life & evolution](#-artificial-life--evolution) | 10 |
+| [🦾 Robotics & simulation](#-robotics--simulation) | 19 |
+| [🎨 3D, game engines & design](#-3d-game-engines--design) | 26 |
+| [🧰 Data, visualization & developer tools](#-data-visualization--developer-tools) | 10 |
 
-### 🤖 AI research & models · 人工智能研究与模型
+### 🤖 AI research & models
 
-| Who · 谁 | Known for · 代表作 |
+| Who | Known for |
 |---|---|
 | [Ai2](https://github.com/allenai) | olmocr · allennlp · OLMo |
 | [aimacode](https://github.com/aimacode) | aima-python · aima-java · aima-exercises |
@@ -69,9 +69,9 @@ Thank you to everyone listed here for sharing your work openly. This is a select
 | [UCSB AI Group](https://github.com/UCSB-AI) | MiniGPT-5 · awesome-vision-language-navigation · LayoutGPT |
 | [Unsloth AI](https://github.com/unslothai) | unsloth · notebooks · hyperlearn |
 
-### 🧩 Agents & AI tooling · 智能体与人工智能工具
+### 🧩 Agents & AI tooling
 
-| Who · 谁 | Known for · 代表作 |
+| Who | Known for |
 |---|---|
 | [acnlabs](https://github.com/acnlabs) | OpenPersona · MetaSpec · awesome-spec-kits |
 | [Agent Zero](https://github.com/agent0ai) | agent-zero · dox · space-agent |
@@ -112,9 +112,9 @@ Thank you to everyone listed here for sharing your work openly. This is a select
 | [Yohei Nakajima](https://github.com/yoheinakajima) | babyagi · instagraph · ditto |
 | [Zhengyao Jiang](https://github.com/ZhengyaoJiang) | PGPortfolio · latentplan · NLRL |
 
-### 🧠 Cognition, brain & neurotechnology · 认知、大脑与神经技术
+### 🧠 Cognition, brain & neurotechnology
 
-| Who · 谁 | Known for · 代表作 |
+| Who | Known for |
 |---|---|
 | [BrainCog](https://github.com/BrainCog-X) | Brain-Cog |
 | [Braindecode](https://github.com/braindecode) | OpenEEGBench |
@@ -142,9 +142,9 @@ Thank you to everyone listed here for sharing your work openly. This is a select
 | [The Blue Brain Project](https://github.com/BlueBrain) | HighFive · Brayns · nexus |
 | [École de Neuropsychologie](https://github.com/neuropsychology) | NeuroKit |
 
-### 🌉 Mathematics, logic & quantum computing · 数学、逻辑与量子计算
+### 🌉 Mathematics, logic & quantum computing
 
-| Who · 谁 | Known for · 代表作 |
+| Who | Known for |
 |---|---|
 | [Astro Automata](https://github.com/astroautomata) | PySR · SymbolicRegression.jl · SymTorch |
 | [JuliaLang](https://github.com/JuliaLang) | julia · IJulia.jl · PackageCompiler.jl |
@@ -155,9 +155,9 @@ Thank you to everyone listed here for sharing your work openly. This is a select
 | [SymPy](https://github.com/sympy) | sympy_gamma · sympy.github.com |
 | [Wolfram Research, Inc.](https://github.com/WolframResearch) | WolframClientForPython · WolframLanguageForJupyter |
 
-### 🧬 Biology & medicine · 生物与医学
+### 🧬 Biology & medicine
 
-| Who · 谁 | Known for · 代表作 |
+| Who | Known for |
 |---|---|
 | [Anand Mayakonda](https://github.com/PoisonAlien) | maftools · trackplot · TCGAmutations |
 | [Arian Jamasb](https://github.com/a-r-j) | graphein · ProteinWorkshop · CPDB |
@@ -181,9 +181,9 @@ Thank you to everyone listed here for sharing your work openly. This is a select
 | [SeqAn](https://github.com/seqan) | seqan3 · lambda |
 | [SunLab](https://github.com/sunlabuiuc) | PyHealth · CTO · bigbox |
 
-### 🌍 Earth & space · 地球与太空
+### 🌍 Earth & space
 
-| Who · 谁 | Known for · 代表作 |
+| Who | Known for |
 |---|---|
 | [Bilawal Sidhu](https://github.com/bilawalsidhu) | gods-eye-view · see-through-walls |
 | [ESA Φ-lab](https://github.com/ESA-PhiLab) | OpenSarToolkit · Major-TOM · iris |
@@ -211,9 +211,9 @@ Thank you to everyone listed here for sharing your work openly. This is a select
 | [UC Berkeley SETI Program](https://github.com/UCBerkeleySETI) | breakthrough · turbo_seti · blimpy |
 | [Vis.gl](https://github.com/visgl) | deck.gl · react-map-gl · luma.gl |
 
-### 🌱 Artificial life & evolution · 人工生命与进化
+### 🌱 Artificial life & evolution
 
-| Who · 谁 | Known for · 代表作 |
+| Who | Known for |
 |---|---|
 | [Ahmed Gad](https://github.com/ahmedfgad) | PyGAD |
 | [Algorithmic SuperIntelligence](https://github.com/algorithmicsuperintelligence) | openevolve · optillm |
@@ -226,9 +226,9 @@ Thank you to everyone listed here for sharing your work openly. This is a select
 | [Robert Tjarko Lange](https://github.com/RobertTLange) | gymnax · evosax · gymnax-blines |
 | [Tom Mohr](https://github.com/tom-mohr) | particle-life-app · particle-life · particle-life-cli |
 
-### 🦾 Robotics & simulation · 机器人与仿真
+### 🦾 Robotics & simulation
 
-| Who · 谁 | Known for · 代表作 |
+| Who | Known for |
 |---|---|
 | [Atsushi Sakai](https://github.com/AtsushiSakai) | PythonRobotics · MATLABRobotics · PyAdvancedControl |
 | [Autorope](https://github.com/autorope) | donkeycar · donkeydocs · donkeypart_ps3_controller |
@@ -250,9 +250,9 @@ Thank you to everyone listed here for sharing your work openly. This is a select
 | [SISSA mathLab](https://github.com/mathLab) | PyGeM · EZyRB · BladeX |
 | [SoftBank Robotics Research](https://github.com/softbankrobotics-research) | qibullet · aruco · sbre_robot_ros_gentoo_prefix |
 
-### 🎨 3D, game engines & design · 三维、游戏引擎与设计
+### 🎨 3D, game engines & design
 
-| Who · 谁 | Known for · 代表作 |
+| Who | Known for |
 |---|---|
 | [Alibaba-Quark](https://github.com/Alibaba-Quark) | LiveAvatar · SSP |
 | [Armory 3D](https://github.com/armory3d) | armorpaint · armory · zui |
@@ -281,9 +281,9 @@ Thank you to everyone listed here for sharing your work openly. This is a select
 | [Unity Technologies](https://github.com/Unity-Technologies) | ml-agents · UnityCsReference · Graphics |
 | [VoiceStudio Labs](https://github.com/VoiceStudio-Labs) | VoiceStudio · voicestudio-gallery |
 
-### 🧰 Data, visualization & developer tools · 数据、可视化与开发工具
+### 🧰 Data, visualization & developer tools
 
-| Who · 谁 | Known for · 代表作 |
+| Who | Known for |
 |---|---|
 | [Apple](https://github.com/apple) | container · foundationdb · pkl |
 | [GitHub](https://github.com/github) | spec-kit · gitignore · awesome-copilot |
@@ -298,4 +298,4 @@ Thank you to everyone listed here for sharing your work openly. This is a select
 
 ---
 
-<sub>Compiled December 2026 from the accounts we follow on GitHub. If you are listed and would prefer a different description — or not to be listed — please [open an issue](https://github.com/A-I-Ethic-Dialogue/A-I-Ethic-Dialogue/issues).<br>整理于 2026 年 12 月，基于我们在 GitHub 上关注的账户。如您被列入其中，并希望修改描述或不被列出，请提交 issue。</sub>
+<sub>Compiled December 2026 from the accounts we follow on GitHub. If you are listed and would prefer a different description — or not to be listed — please [open an issue](https://github.com/A-I-Ethic-Dialogue/A-I-Ethic-Dialogue/issues).</sub>
