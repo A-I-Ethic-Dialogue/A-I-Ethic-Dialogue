@@ -1,10 +1,10 @@
 # Who we learn from · 我们向谁学习
 
 People, labs and communities whose open work shapes how we think and build — grouped by field so others can find their way around.<br>
-<sub>这些个人、实验室与社区的开放成果塑造了我们的思考与构建方式——按领域分组，便于他人查阅。</sub>
+这些个人、实验室与社区的开放成果塑造了我们的思考与构建方式——按领域分组，便于他人查阅。
 
 Thank you to everyone listed here for sharing your work openly. This is a selection, not a ranking; within each field the order is alphabetical.<br>
-<sub>感谢此处列出的每一位公开分享自己的成果。本列表仅为精选，并非排名；各领域内按字母顺序排列。</sub>
+感谢此处列出的每一位公开分享自己的成果。本列表仅为精选，并非排名；各领域内按字母顺序排列。
 
 | Field · 领域 | Accounts · 账户 |
 |---|---:|
