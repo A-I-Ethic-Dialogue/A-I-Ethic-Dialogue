@@ -1,8 +1,10 @@
 # Who we learn from · 我们向谁学习
 
-People, labs and communities whose open work shapes how we think and build — grouped by field so others can find their way around.
+People, labs and communities whose open work shapes how we think and build — grouped by field so others can find their way around.<br>
+<sub>这些个人、实验室与社区的开放成果塑造了我们的思考与构建方式——按领域分组，便于他人查阅。</sub>
 
-Thank you to everyone listed here for sharing your work openly. This is a selection, not a ranking; within each field the order is alphabetical.
+Thank you to everyone listed here for sharing your work openly. This is a selection, not a ranking; within each field the order is alphabetical.<br>
+<sub>感谢此处列出的每一位公开分享自己的成果。本列表仅为精选，并非排名；各领域内按字母顺序排列。</sub>
 
 | Field · 领域 | Accounts · 账户 |
 |---|---:|
@@ -296,4 +298,4 @@ Thank you to everyone listed here for sharing your work openly. This is a select
 
 ---
 
-<sub>Compiled December 2026 from the accounts we follow on GitHub. If you are listed and would prefer a different description — or not to be listed — please [open an issue](https://github.com/A-I-Ethic-Dialogue/A-I-Ethic-Dialogue/issues).</sub>
+<sub>Compiled December 2026 from the accounts we follow on GitHub. If you are listed and would prefer a different description — or not to be listed — please [open an issue](https://github.com/A-I-Ethic-Dialogue/A-I-Ethic-Dialogue/issues).<br>整理于 2026 年 12 月，基于我们在 GitHub 上关注的账户。如您被列入其中，并希望修改描述或不被列出，请提交 issue。</sub>
