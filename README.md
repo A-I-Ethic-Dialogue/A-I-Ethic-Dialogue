@@ -95,6 +95,11 @@ Beyond analysis, we build runtimes, simulations and interactive interfaces.<br>
 
 <sub>The full Chinese version of both tables is on the [简体中文](README.zh-CN.md) page.</sub>
 
+#### 🌱 First project · 首个项目
+
+**[Astroflora 2 · Plant Lab](https://github.com/A-I-Ethic-Dialogue/astroflora-2)** — a virtual learning and research lab for lavender in a space-inspired bioreactor. 🚧 In development.<br>
+**[Astroflora 2 · 植物实验室](https://github.com/A-I-Ethic-Dialogue/astroflora-2/blob/main/README.zh-CN.md)**——置于受航天启发的生物反应器中的薰衣草虚拟学习与研究实验室。🚧 开发中。
+
 #### 🧭 Where it's heading · 发展方向
 
 Toward integrated architectures in which perception, world models, motivation and memory work together — embodied in simulation, auditable at every step, and bound by explicit ethical constraints.<br>
