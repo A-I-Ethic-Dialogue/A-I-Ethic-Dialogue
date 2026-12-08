@@ -12,13 +12,18 @@ Independent research and engineering at the intersection of **artificial intelli
 The guiding question: *how can intelligent systems perceive, reason and act together with people — transparently and safely?*<br>
 核心问题：*智能系统如何与人类一同感知、推理与行动——并做到透明与安全？*
 
+#### 🌱 First project · 首个项目
+
+**[Astroflora 2 · Plant Lab](https://github.com/A-I-Ethic-Dialogue/astroflora-2)** — a virtual plant lab: in a simulated growth chamber inspired by space research, explore how lavender responds to changes in its environment. 🚧 In development.<br>
+**[Astroflora 2 · 植物实验室](https://github.com/A-I-Ethic-Dialogue/astroflora-2/blob/main/README.zh-CN.md)**——一个虚拟植物实验室：在受航天研究启发的模拟生长舱中，探索薰衣草如何响应环境变化。🚧 开发中。
+
 #### 🌫️ Air quality research · 空气质量研究
 
 We welcome exchanges with air quality researchers, especially colleagues working in China. We're interested in sharing methods and exploring collaboration on air quality monitoring, exposure assessment and data analysis.<br>
 欢迎从事空气质量研究的同行与我们交流。我们尤其期待与在中国开展相关研究的同行分享空气质量监测、暴露评估和数据分析方面的方法，并探讨合作机会。
 
-One example of the interdisciplinary work we admire: a team from Tsinghua and Fudan University combined field measurements of 368 emission sources, chemical fingerprinting, toxicity assays and exposure modelling to show how differently fine particles from different sources affect health ([*Nature*, 2025](https://www.nature.com/articles/s41586-025-09158-w) · [Tsinghua University](https://www.tsinghua.edu.cn/enven/info/1088/2370.htm)).<br>
-我们欣赏的跨学科研究范例之一：清华大学与复旦大学的团队将 368 个排放源的现场测量、化学指纹分析、毒性实验与暴露建模相结合，揭示了不同来源的细颗粒物对健康影响的显著差异（[*Nature*，2025](https://www.nature.com/articles/s41586-025-09158-w) · [清华大学](https://www.tsinghua.edu.cn/enven/info/1088/2370.htm)）。
+One example of the interdisciplinary work we admire: a team from Tsinghua and Fudan University combined field measurements of 368 emission sources, chemical fingerprinting, toxicity assays and exposure modelling to show how the toxicity of fine particles (PM₂.₅) differs depending on their emission source ([*Nature*, 2025](https://www.nature.com/articles/s41586-025-09158-w) · [Tsinghua University](https://www.tsinghua.edu.cn/enven/info/1088/2370.htm)).<br>
+我们欣赏的跨学科研究范例之一：清华大学与复旦大学的团队将 368 个排放源的现场测量、化学指纹分析、毒性实验与暴露建模相结合，揭示了细颗粒物（PM₂.₅）的毒性如何因排放源而异（[*Nature*，2025](https://www.nature.com/articles/s41586-025-09158-w) · [清华大学](https://www.tsinghua.edu.cn/enven/info/1088/2370.htm)）。
 
 ---
 
@@ -95,11 +100,6 @@ Beyond analysis, we build runtimes, simulations and interactive interfaces.<br>
 
 <sub>The full Chinese version of both tables is on the [简体中文](README.zh-CN.md) page.</sub>
 
-#### 🌱 First project · 首个项目
-
-**[Astroflora 2 · Plant Lab](https://github.com/A-I-Ethic-Dialogue/astroflora-2)** — a virtual learning and research lab for lavender in a space-inspired bioreactor. 🚧 In development.<br>
-**[Astroflora 2 · 植物实验室](https://github.com/A-I-Ethic-Dialogue/astroflora-2/blob/main/README.zh-CN.md)**——置于受航天启发的生物反应器中的薰衣草虚拟学习与研究实验室。🚧 开发中。
-
 #### 🧭 Where it's heading · 发展方向
 
 Toward integrated architectures in which perception, world models, motivation and memory work together — embodied in simulation, auditable at every step, and bound by explicit ethical constraints.<br>
@@ -112,4 +112,4 @@ The people, labs and communities whose open work shapes ours, grouped by field: 
 
 ---
 
-<sub>Views expressed here are our own. Projects shown are experimental and for learning purposes. Examples shared here use publicly available datasets.<br>此处观点仅代表我们自己。所展示的项目均为实验性质，仅用于学习。此处分享的示例均使用公开数据集。</sub>
+<sub>Views expressed here are our own. Projects shown are experimental and for learning purposes. When our examples use external datasets, we cite their sources.<br>此处观点仅代表我们自己。所展示的项目均为实验性质，仅用于学习。若示例使用外部数据集，我们会注明其来源。</sub>

@@ -10,11 +10,15 @@
 
 核心问题：*智能系统如何与人类一同感知、推理与行动——并做到透明与安全？*
 
+#### 🌱 首个项目
+
+**[Astroflora 2 · 植物实验室](https://github.com/A-I-Ethic-Dialogue/astroflora-2/blob/main/README.zh-CN.md)**——一个虚拟植物实验室：在受航天研究启发的模拟生长舱中，探索薰衣草如何响应环境变化。🚧 开发中。
+
 #### 🌫️ 空气质量研究
 
 欢迎从事空气质量研究的同行与我们交流。我们尤其期待与在中国开展相关研究的同行分享空气质量监测、暴露评估和数据分析方面的方法，并探讨合作机会。
 
-我们欣赏的跨学科研究范例之一：清华大学与复旦大学的团队将 368 个排放源的现场测量、化学指纹分析、毒性实验与暴露建模相结合，揭示了不同来源的细颗粒物对健康影响的显著差异（[*Nature*，2025](https://www.nature.com/articles/s41586-025-09158-w) · [清华大学](https://www.tsinghua.edu.cn/enven/info/1088/2370.htm)）。
+我们欣赏的跨学科研究范例之一：清华大学与复旦大学的团队将 368 个排放源的现场测量、化学指纹分析、毒性实验与暴露建模相结合，揭示了细颗粒物（PM₂.₅）的毒性如何因排放源而异（[*Nature*，2025](https://www.nature.com/articles/s41586-025-09158-w) · [清华大学](https://www.tsinghua.edu.cn/enven/info/1088/2370.htm)）。
 
 ---
 
@@ -72,10 +76,6 @@ NumPy · SciPy · pandas · Polars · scikit-learn · statsmodels · SymPy · xa
 | 神经与自适应模型 | PyTorch · MLX · 液态神经网络 (ncps) · pymdp |
 | 研究与参考 | PSI 理论 · MicroPsi · OpenCog Hyperon · JEPA 世界模型 · Braindecode · BrainPy · pyRiemann · PsychoPy |
 
-#### 🌱 首个项目
-
-**[Astroflora 2 · 植物实验室](https://github.com/A-I-Ethic-Dialogue/astroflora-2/blob/main/README.zh-CN.md)**——置于受航天启发的生物反应器中的薰衣草虚拟学习与研究实验室。🚧 开发中。
-
 #### 🧭 发展方向
 
 迈向感知、世界模型、动机与记忆协同运作的整合架构——在仿真中具身实现，每一步皆可审计，并受明确的伦理约束。
@@ -86,4 +86,4 @@ NumPy · SciPy · pandas · Polars · scikit-learn · statsmodels · SymPy · xa
 
 ---
 
-<sub>此处观点仅代表我们自己。所展示的项目均为实验性质，仅用于学习。此处分享的示例均使用公开数据集。</sub>
+<sub>此处观点仅代表我们自己。所展示的项目均为实验性质，仅用于学习。若示例使用外部数据集，我们会注明其来源。</sub>
