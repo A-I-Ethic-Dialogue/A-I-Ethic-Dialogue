@@ -80,7 +80,7 @@ NumPy · SciPy · pandas · Polars · scikit-learn · statsmodels · SymPy · xa
 | 神经与自适应模型 | PyTorch · MLX · 液态神经网络 (ncps) · pymdp |
 | 研究与参考 | PSI 理论 · MicroPsi · OpenCog Hyperon · JEPA 世界模型 · Braindecode · BrainPy · pyRiemann · PsychoPy |
 
-#### 🧭 发展方向
+#### 🔭 发展方向
 
 迈向感知、世界模型、动机与记忆协同运作的整合架构——在仿真中具身实现，每一步皆可审计，并受明确的伦理约束。
 

@@ -105,7 +105,7 @@ Beyond analysis, we build runtimes, simulations and interactive interfaces.<br>
 
 <sub>The full Chinese version of both tables is on the [简体中文](README.zh-CN.md) page.</sub>
 
-#### 🧭 Where it's heading · 发展方向
+#### 🔭 Where it's heading · 发展方向
 
 Toward integrated architectures in which perception, world models, motivation and memory work together — embodied in simulation, auditable at every step, and bound by explicit ethical constraints.<br>
 迈向感知、世界模型、动机与记忆协同运作的整合架构——在仿真中具身实现，每一步皆可审计，并受明确的伦理约束。
