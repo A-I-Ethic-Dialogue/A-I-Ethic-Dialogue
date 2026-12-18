@@ -4,10 +4,15 @@
 
 <p align="center"><b>English</b> · <a href="README.zh-CN.md"><b>简体中文</b></a></p>
 
-### Hi there 🖖 · 你好
+### Lysander Lumara Labs
 
-Independent research and engineering at the intersection of **artificial intelligence, cognition and ethics**.<br>
-在**人工智能、认知与伦理**的交汇处开展独立研究与工程实践。
+*Intelligence · Life · Imagination — exploring the intelligence of life.*<br>
+*智能 · 生命 · 想象——探索生命的智能。*
+
+Hi there 🖖 · 你好
+
+**Lysander Lumara Labs** is an independent research lab. We work at the intersection of **artificial intelligence, cognition and ethics**, and bring in methods from the life and environmental sciences, from plant simulation to air quality.<br>
+**Lysander Lumara Labs** 是一个独立研究实验室。我们在**人工智能、认知与伦理**的交汇处开展研究与工程实践，并引入生命科学与环境科学的方法，从植物模拟到空气质量研究。
 
 The guiding question: *how can intelligent systems perceive, reason and act together with people — transparently and safely?*<br>
 核心问题：*智能系统如何与人类一同感知、推理与行动——并做到透明与安全？*
